@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -65,7 +65,7 @@ NSString  *AppTestsKey = @"GPDefaultFilterTests";
                            toLiveTests: initialTestDictionary];
     applicationProvidedTests = [[NSDictionary alloc] initWithDictionary: initialTestDictionary];
 
-    // Load additional user-created tests from preferences.
+    // Load additional user-created tests from settings.
     NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
     [self addStoredTestsFromDictionary: [userDefaults dictionaryForKey: UserTestsKey]
                            toLiveTests: initialTestDictionary];

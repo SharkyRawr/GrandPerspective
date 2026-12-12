@@ -1,60 +1,63 @@
-/* Class = "NSWindow"; title = "Preferences"; ObjectID = "6"; */
-"6.title" = "Asetukset";
+/* Class = "NSWindow"; title = "Settings"; ObjectID = "6"; */
+"6.title" = "Preferencias";
 
 /* Class = "NSBox"; title = "Display"; ObjectID = "29"; */
-"29.title" = "Ulkoasu";
+"29.title" = "Mostrar";
 
 /* Class = "NSBox"; title = "Scanning"; ObjectID = "57"; */
-"57.title" = "Skannaus";
+"57.title" = "Escaneando";
+
+/* Class = "NSMenuItem"; title = "Item1"; ObjectID = "61"; */
+"61.title" = "OtrasVistas";
 
 /* Class = "NSBox"; title = "Actions"; ObjectID = "72"; */
-"72.title" = "Toiminnot";
+"72.title" = "Acciones";
 
 /* Class = "NSMenuItem"; title = "Files and folders"; ObjectID = "78"; */
-"78.title" = "Tiedostot ja hakemistot";
+"78.title" = "Archivos y carpetas";
 
 /* Class = "NSMenuItem"; title = "Close old window"; ObjectID = "153"; */
-"153.title" = "Sulje vanha ikkuna";
+"153.title" = "Cerrar ventana antigua";
 
 /* Class = "NSTextFieldCell"; title = "Palette:"; ObjectID = "167"; */
-"167.title" = "Paletti:";
+"167.title" = "Paleta:";
 
 /* Class = "NSTextFieldCell"; title = "Color by:"; ObjectID = "172"; */
-"172.title" = "Väritä:";
+"172.title" = "Color por:";
 
 /* Class = "NSTextFieldCell"; title = "File size measure:"; ObjectID = "174"; */
-"174.title" = "Tiedostokoon mitta:";
+"174.title" = "Medida del tamaño del archivo:";
 
 /* Class = "NSButtonCell"; title = "Always require confirmation"; ObjectID = "176"; */
-"176.title" = "Vaadi aina varmistusta";
+"176.title" = "Siempre precisa confirmación";
 
 /* Class = "NSTextFieldCell"; title = "Enable deletion of:"; ObjectID = "177"; */
-"177.title" = "Salli poisto:";
+"177.title" = "Habilitar el borrado de:";
 
 /* Class = "NSTextFieldCell"; title = "After full rescan:"; ObjectID = "178"; */
-"178.title" = "Täyden skannin jälkeen:";
+"178.title" = "Después del resecanedo completo:";
 
 /* Class = "NSTextFieldCell"; title = "Mask:"; ObjectID = "181"; */
-"181.title" = "Maski:";
+"181.title" = "Máscara:";
 
 /* Class = "NSButtonCell"; title = "Show entire volume"; ObjectID = "199"; */
-"199.title" = "Näytä koko levy";
+"199.title" = "Mostrar la unidad completa";
 
 /* Class = "NSTextFieldCell"; title = "File size unit system:"; ObjectID = "214"; */
-"214.title" = "Tiedostokoon yksikkö:";
+"214.title" = "Tamaño de la unidad del sistema:";
 
 /* Class = "NSTextFieldCell"; title = "Default filter:"; ObjectID = "bAf-Lb-Hos"; */
-"bAf-Lb-Hos.title" = "Oletussuodatin:";
+"bAf-Lb-Hos.title" = "Filtro por defecto:";
 
 /* Class = "NSTextFieldCell"; title = "Show:"; ObjectID = "fpR-JL-BuW"; */
-"fpR-JL-BuW.title" = "Näytä:";
+"fpR-JL-BuW.title" = "Mostrar:";
 
 /* Class = "NSTextFieldCell"; title = "After closing last view:"; ObjectID = "KFu-2k-t7Z"; */
-"KFu-2k-t7Z.title" = "Viimeisen näkymän suljettua:";
+"KFu-2k-t7Z.title" = "Tras cerrar la última vista:";
 
-/* Class = "NSMenuItem"; title = "Terminate application"; ObjectID = "Rrr-CG-7lo"; */
-"Rrr-CG-7lo.title" = "Lopeta ohjelma";
+/* Class = "NSMenuItem"; title = "Quit application"; ObjectID = "Rrr-CG-7lo"; */
+"Rrr-CG-7lo.title" = "Terminar la aplicación";
 
 /* Class = "NSTextFieldCell"; title = "Display focus:"; ObjectID = "tci-ro-rrH"; */
-"tci-ro-rrH.title" = "Kohdistus:";
+"tci-ro-rrH.title" = "Visualizar enfoque:";
 

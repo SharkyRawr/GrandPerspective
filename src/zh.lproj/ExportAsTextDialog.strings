@@ -5,7 +5,7 @@
 "1St-Xy-2b2.title" = "添加表头";
 
 /* Class = "NSButtonCell"; title = "Last access time"; ObjectID = "aFG-JK-wpH"; */
-"aFG-JK-wpH.title" = "访问时间";
+"aFG-JK-wpH.title" = "上次访问时间";
 
 /* Class = "NSWindow"; title = "Export As Text"; ObjectID = "F0z-JX-Cv5"; */
 "F0z-JX-Cv5.title" = "导出为文本";

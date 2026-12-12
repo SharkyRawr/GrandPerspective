@@ -98,7 +98,7 @@
 		AA83A65410F67A2E002542E4 /* FilterPopUpControl.m in Sources */ = {isa = PBXBuildFile; fileRef = AA83A65310F67A2E002542E4 /* FilterPopUpControl.m */; };
 		AA83A70F10F8AE5E002542E4 /* FilterTestEditor.m in Sources */ = {isa = PBXBuildFile; fileRef = AA83A70E10F8AE5E002542E4 /* FilterTestEditor.m */; };
 		AA83A76410F91791002542E4 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA83A76210F91791002542E4 /* MainMenu.xib */; };
-		AA83A79910F922B8002542E4 /* PreferencesPanel.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA83A79710F922B8002542E4 /* PreferencesPanel.xib */; };
+		AA83A79910F922B8002542E4 /* SettingsPanel.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA83A79710F922B8002542E4 /* SettingsPanel.xib */; };
 		AA83A8E010FA639B002542E4 /* SaveImageDialog.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA83A8DE10FA639B002542E4 /* SaveImageDialog.xib */; };
 		AA83A8E310FA63A9002542E4 /* ProgressPanel.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA83A8E110FA63A9002542E4 /* ProgressPanel.xib */; };
 		AA85C3F91CD143BA00952C57 /* GrandPerspectiveScan.iconset in Resources */ = {isa = PBXBuildFile; fileRef = AA85C3F81CD143BA00952C57 /* GrandPerspectiveScan.iconset */; };
@@ -154,7 +154,7 @@
 		AAC9B6490B7FA94A002B3ECE /* GrandPerspectiveHelp in Resources */ = {isa = PBXBuildFile; fileRef = AAC9B6340B7FA94A002B3ECE /* GrandPerspectiveHelp */; };
 		AAD1BC63249D39E900F749EB /* TreeDrawerBase.m in Sources */ = {isa = PBXBuildFile; fileRef = AAD1BC62249D39E900F749EB /* TreeDrawerBase.m */; };
 		AAD50FCE21BDB30F00784BBF /* AlertMessage.m in Sources */ = {isa = PBXBuildFile; fileRef = AAD50FCD21BDB30F00784BBF /* AlertMessage.m */; };
-		AAD8DFB30B077ED20060DADA /* PreferencesPanelControl.m in Sources */ = {isa = PBXBuildFile; fileRef = AAD8DFB20B077ED20060DADA /* PreferencesPanelControl.m */; };
+		AAD8DFB30B077ED20060DADA /* SettingsPanelControl.m in Sources */ = {isa = PBXBuildFile; fileRef = AAD8DFB20B077ED20060DADA /* SettingsPanelControl.m */; };
 		AADD34930B8B902000AC2C97 /* Tests.strings in Resources */ = {isa = PBXBuildFile; fileRef = AADD34910B8B902000AC2C97 /* Tests.strings */; };
 		AAE476C21D0D945E007CF42F /* RecentDocumentTableCellView.m in Sources */ = {isa = PBXBuildFile; fileRef = AAE476C11D0D945E007CF42F /* RecentDocumentTableCellView.m */; };
 		AAE476C51D0D947E007CF42F /* StartWindowControl.m in Sources */ = {isa = PBXBuildFile; fileRef = AAE476C41D0D947E007CF42F /* StartWindowControl.m */; };
@@ -180,7 +180,7 @@
 		8D1107310486CEB800E47090 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		8D1107320486CEB800E47090 /* GrandPerspective.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GrandPerspective.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA0490351CFB3A4200ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
-		AA0490361CFB3A4200ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA0490361CFB3A4200ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA0490371CFB3A4300ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AA0490381CFB3A4300ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
 		AA0490391CFB3A4300ADAA76 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/DirectoryViewWindow.strings; sourceTree = "<group>"; };
@@ -222,7 +222,7 @@
 		AA19DF5A258661DA00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AA19DF5B258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AA19DF5C258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AA19DF5D258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA19DF5D258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA19DF5E258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AA19DF5F258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AA19DF60258661DB00D9A6C5 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/ExportAsTextDialog.strings; sourceTree = "<group>"; };
@@ -252,7 +252,7 @@
 		AA37C9E41FAFA5070032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/Taglines.strings; sourceTree = "<group>"; };
 		AA37C9E51FAFA5070032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		AA37C9E61FAFA5080032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
-		AA37C9E71FAFA5080032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA37C9E71FAFA5080032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA37C9E81FAFA5080032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AA37C9E91FAFA5080032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/StartWindow.strings; sourceTree = "<group>"; };
 		AA37C9EA1FAFA5090032D799 /* zh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh; path = zh.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
@@ -305,7 +305,7 @@
 		AA541EBF29F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AA541EC029F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AA541EC129F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AA541EC229F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA541EC229F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA541EC329F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AA541EC429F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AA541EC529F406E100F9D3D6 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/ExportAsTextDialog.strings; sourceTree = "<group>"; };
@@ -361,7 +361,7 @@
 		AA62F2B11FC1D8270089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Names.strings; sourceTree = "<group>"; };
 		AA62F2B21FC1D8270089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/PopUpMenu.strings; sourceTree = "<group>"; };
 		AA62F2B31FC1D8280089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/ProgressPanel.strings; sourceTree = "<group>"; };
-		AA62F2B41FC1D8280089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA62F2B41FC1D8280089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA62F2B51FC1D8280089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/FiltersWindow.strings; sourceTree = "<group>"; };
 		AA62F2B61FC1D8290089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/StartWindow.strings; sourceTree = "<group>"; };
 		AA62F2B71FC1D8290089E127 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/MainMenu.strings; sourceTree = "<group>"; };
@@ -499,7 +499,7 @@
 		AA9F9F3527085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AA9F9F3627085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AA9F9F3727085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AA9F9F3827085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AA9F9F3827085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AA9F9F3927085E7400423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AA9F9F3A27085E7500423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AA9F9F3B27085E7500423EF4 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/ExportAsTextDialog.strings; sourceTree = "<group>"; };
@@ -538,7 +538,7 @@
 		AAA857F022F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AAA857F122F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AAA857F222F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AAA857F322F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AAA857F322F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AAA857F422F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AAA857F522F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AAA857F622F7643200DB3BE5 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/StartWindow.strings; sourceTree = "<group>"; };
@@ -580,7 +580,7 @@
 		AAC14E35243889D000E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AAC14E36243889D000E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AAC14E37243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AAC14E38243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AAC14E38243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AAC14E39243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AAC14E3A243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AAC14E3B243889D100E132F2 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/ExportAsTextDialog.strings; sourceTree = "<group>"; };
@@ -610,7 +610,7 @@
 		AAD116B029AA0CC3007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/FilterWindow.strings; sourceTree = "<group>"; };
 		AAD116B129AA0CC3007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/FilterSelectionPanel.strings; sourceTree = "<group>"; };
 		AAD116B229AA0CC3007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/FilterTestWindow.strings; sourceTree = "<group>"; };
-		AAD116B329AA0CC4007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AAD116B329AA0CC4007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AAD116B429AA0CC4007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/UniformTypeRankingWindow.strings; sourceTree = "<group>"; };
 		AAD116B529AA0CC4007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/SaveImageDialog.strings; sourceTree = "<group>"; };
 		AAD116B629AA0CC4007127C3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/ExportAsTextDialog.strings; sourceTree = "<group>"; };
@@ -635,16 +635,16 @@
 		AAD702B81CE9C305005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/FilterWindow.xib; sourceTree = "<group>"; };
 		AAD702B91CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/FilterSelectionPanel.xib; sourceTree = "<group>"; };
 		AAD702BA1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/FilterTestWindow.xib; sourceTree = "<group>"; };
-		AAD702BB1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/PreferencesPanel.xib; sourceTree = "<group>"; };
+		AAD702BB1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SettingsPanel.xib; sourceTree = "<group>"; };
 		AAD702BC1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/UniformTypeRankingWindow.xib; sourceTree = "<group>"; };
 		AAD702BD1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SaveImageDialog.xib; sourceTree = "<group>"; };
 		AAD702BE1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/StartWindow.xib; sourceTree = "<group>"; };
 		AAD702BF1CE9C306005AA800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ProgressPanel.xib; sourceTree = "<group>"; };
-		AAD8DFB00B077EB90060DADA /* PreferencesPanelControl.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = PreferencesPanelControl.h; path = control/PreferencesPanelControl.h; sourceTree = "<group>"; };
-		AAD8DFB20B077ED20060DADA /* PreferencesPanelControl.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; name = PreferencesPanelControl.m; path = control/PreferencesPanelControl.m; sourceTree = "<group>"; };
+		AAD8DFB00B077EB90060DADA /* SettingsPanelControl.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = SettingsPanelControl.h; path = control/SettingsPanelControl.h; sourceTree = "<group>"; };
+		AAD8DFB20B077ED20060DADA /* SettingsPanelControl.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; name = SettingsPanelControl.m; path = control/SettingsPanelControl.m; sourceTree = "<group>"; };
 		AADD349A0B8B905900AC2C97 /* nl */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Tests.strings; sourceTree = "<group>"; };
 		AAE311CB217B7B4E002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Taglines.strings; sourceTree = "<group>"; };
-		AAE311CC217B7B4E002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/PreferencesPanel.strings; sourceTree = "<group>"; };
+		AAE311CC217B7B4E002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/SettingsPanel.strings; sourceTree = "<group>"; };
 		AAE311CD217B7B4E002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
 		AAE311CE217B7B4F002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/StartWindow.strings; sourceTree = "<group>"; };
 		AAE311CF217B7B4F002A3CCE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Tests.strings; sourceTree = "<group>"; };
@@ -773,7 +773,7 @@
 				AA524609110201780018897B /* FilterWindow.xib */,
 				AA524615110202080018897B /* FilterSelectionPanel.xib */,
 				AA52460D110201990018897B /* FilterTestWindow.xib */,
-				AA83A79710F922B8002542E4 /* PreferencesPanel.xib */,
+				AA83A79710F922B8002542E4 /* SettingsPanel.xib */,
 				AA524611110201BA0018897B /* UniformTypeRankingWindow.xib */,
 				AA83A8DE10FA639B002542E4 /* SaveImageDialog.xib */,
 				AA054A9723942FE0001A5826 /* ExportAsTextDialog.xib */,
@@ -1054,8 +1054,8 @@
 				AA524624110203070018897B /* FilterTestWindowControl.m */,
 				AA524619110202F50018897B /* FilterSelectionPanelControl.h */,
 				AA52461A110202F50018897B /* FilterSelectionPanelControl.m */,
-				AAD8DFB00B077EB90060DADA /* PreferencesPanelControl.h */,
-				AAD8DFB20B077ED20060DADA /* PreferencesPanelControl.m */,
+				AAD8DFB00B077EB90060DADA /* SettingsPanelControl.h */,
+				AAD8DFB20B077ED20060DADA /* SettingsPanelControl.m */,
 				AA52462D1102031D0018897B /* UniformTypeRankingWindowControl.h */,
 				AA52462E1102031D0018897B /* UniformTypeRankingWindowControl.m */,
 				AA402FEA0A5B01A6004EAAF3 /* SaveImageDialogControl.h */,
@@ -1248,7 +1248,7 @@
 				AA13FCE91077318700AE3B23 /* Checkmark.png in Resources */,
 				AA83A54E10F3D061002542E4 /* DirectoryViewWindow.xib in Resources */,
 				AA83A76410F91791002542E4 /* MainMenu.xib in Resources */,
-				AA83A79910F922B8002542E4 /* PreferencesPanel.xib in Resources */,
+				AA83A79910F922B8002542E4 /* SettingsPanel.xib in Resources */,
 				AA83A8E010FA639B002542E4 /* SaveImageDialog.xib in Resources */,
 				AA83A8E310FA63A9002542E4 /* ProgressPanel.xib in Resources */,
 				AA524607110201520018897B /* FiltersWindow.xib in Resources */,
@@ -1293,7 +1293,7 @@
 				AAC26BCD0A8CAF4800F2DA33 /* ScanTaskExecutor.m in Sources */,
 				AA16DABC0AF93C7D005052D1 /* NotifyingPanel.m in Sources */,
 				AAFB1197238AD5E900D616C3 /* RawTreeWriter.m in Sources */,
-				AAD8DFB30B077ED20060DADA /* PreferencesPanelControl.m in Sources */,
+				AAD8DFB30B077ED20060DADA /* SettingsPanelControl.m in Sources */,
 				AAA923F22CD7CC9900ED4551 /* TextOutput.m in Sources */,
 				AA5974CA0B31687600EF3248 /* FileItemPathStringCache.m in Sources */,
 				AA8FEB510B6CD0810049FF42 /* ScanTaskInput.m in Sources */,
@@ -1665,7 +1665,7 @@
 			name = MainMenu.xib;
 			sourceTree = "<group>";
 		};
-		AA83A79710F922B8002542E4 /* PreferencesPanel.xib */ = {
+		AA83A79710F922B8002542E4 /* SettingsPanel.xib */ = {
 			isa = PBXVariantGroup;
 			children = (
 				AAD702BB1CE9C306005AA800 /* Base */,
@@ -1680,7 +1680,7 @@
 				AAD116B329AA0CC4007127C3 /* es */,
 				AA541EC229F406E100F9D3D6 /* el */,
 			);
-			name = PreferencesPanel.xib;
+			name = SettingsPanel.xib;
 			sourceTree = "<group>";
 		};
 		AA83A8DE10FA639B002542E4 /* SaveImageDialog.xib */ = {
@@ -1822,7 +1822,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
 			};
@@ -1863,7 +1863,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				SDKROOT = macosx;
 			};
 			name = Deployment;
@@ -1903,7 +1903,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				SDKROOT = macosx;
 			};
 			name = Default;
@@ -1918,7 +1918,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 29;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -1932,7 +1932,7 @@
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = /Applications;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				PRODUCT_BUNDLE_IDENTIFIER = net.sourceforge.grandperspectiv;
 				PRODUCT_NAME = GrandPerspective;
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1952,7 +1952,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 29;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -1963,7 +1963,7 @@
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = /Applications;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				PRODUCT_BUNDLE_IDENTIFIER = net.sourceforge.grandperspectiv;
 				PRODUCT_NAME = GrandPerspective;
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1982,7 +1982,7 @@
 				CODE_SIGN_IDENTITY = "Mac Developer";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 29;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -1993,7 +1993,7 @@
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = /Applications;
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 3.8.1;
+				MARKETING_VERSION = 3.8.2;
 				PRODUCT_BUNDLE_IDENTIFIER = net.sourceforge.grandperspectiv;
 				PRODUCT_NAME = GrandPerspective;
 				PROVISIONING_PROFILE_SPECIFIER = "";

@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -261,7 +261,7 @@ NSMutableDictionary  *createToolbarItemLookup = nil;
   
   SelectorObject  *selObj = createToolbarItemLookup[itemIdentifier];
   if (selObj == nil) {
-    // May happen when user preferences refers to old/outdated toolbar items
+    // May happen when user settings refers to old/outdated toolbar items
     os_log(LogManager.defaultLogManager.mainLog,
            "Unrecognized toolbar item: %@", itemIdentifier);
     return nil;

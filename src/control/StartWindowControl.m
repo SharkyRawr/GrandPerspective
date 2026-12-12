@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -23,7 +23,7 @@
 #import "RecentDocumentTableCellView.h"
 #import "LocalizableStrings.h"
 #import "ControlConstants.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "LogManager.h"
 
 NSString*  TaglineTable = @"Taglines";
@@ -379,7 +379,7 @@ NSString*  checkFdaPermissionsPath = @"~/Library/Safari";
   NSAlert *alert = [[[NSAlert alloc] init] autorelease];
 
   // Options: Fix it, or Continue anyway
-  [alert addButtonWithTitle: NSLocalizedString(@"Edit System Preferences", @"FDA warning alert")];
+  [alert addButtonWithTitle: NSLocalizedString(@"Edit System Settings", @"FDA warning alert")];
   [alert addButtonWithTitle: CONTINUE_BUTTON_TITLE];
 
   alert.messageText = NSLocalizedString
@@ -387,7 +387,7 @@ NSString*  checkFdaPermissionsPath = @"~/Library/Safari";
     @"FDA warning alert");
 
   alert.informativeText = NSLocalizedString
-    (@"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences.",
+    (@"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings.",
      @"FDA warning alert");
 
   alert.showsSuppressionButton = YES;

@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -23,7 +23,7 @@
 #import "ItemPathModel.h"
 #import "ItemPathBuilder.h"
 #import "ItemLocator.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "TreeDrawerBaseSettings.h"
 
 #import "LogManager.h"

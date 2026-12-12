@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -25,7 +25,7 @@
  */
 extern NSString  *UniformTypeRankingChangedEvent;
 
-/* The key that is used to store the ranking in the user preferences.
+/* The key that is used to store the ranking in the user settings.
  */
 extern NSString  *UniformTypesRankingKey;
 
@@ -41,7 +41,7 @@ extern NSString  *UniformTypesRankingKey;
 
 @property (class, nonatomic, readonly) UniformTypeRanking *defaultUniformTypeRanking;
 
-/* Loads the ranking from the user preferences. It adds new types to the type inventory as needed.
+/* Loads the ranking from the user settings. It adds new types to the type inventory as needed.
  * This method should therefore not be invoked while another thread may also be using/modifying the
  * inventory.
  */

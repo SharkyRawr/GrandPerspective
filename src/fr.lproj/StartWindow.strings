@@ -19,6 +19,9 @@
 /* Class = "NSWindow"; title = "Welcome"; ObjectID = "QvC-M9-y7g"; */
 "QvC-M9-y7g.title" = "Bienvenue";
 
+/* Class = "NSButtonCell"; title = "Scan"; ObjectID = "Slg-Ic-YAu"; */
+"Slg-Ic-YAu.title" = "Analyse";
+
 /* Class = "NSTextFieldCell"; title = "Path"; ObjectID = "UhX-F8-bW1"; */
 "UhX-F8-bW1.title" = "Chemin";
 

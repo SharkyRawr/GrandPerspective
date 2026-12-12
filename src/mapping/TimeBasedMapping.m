@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -23,7 +23,7 @@
 #import "DirectoryItem.h"
 #import "PlainFileItem.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "TreeWriter.h"
 #import "LogManager.h"
 
@@ -128,7 +128,7 @@ const int  minTimeDelta = 60;
     os_log(logger, "Minimum time is in the future.");
   }
   
-  // Check if the preferences override the minimum.
+  // Check if the settings override the minimum.
   NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
   NSString  *minTimeBoundString = [userDefaults stringForKey: MinimumTimeBoundForColorMappingKey];
   CFAbsoluteTime minTimeBound;
@@ -154,7 +154,7 @@ const int  minTimeDelta = 60;
            MinimumTimeBoundForColorMappingKey);
   } else if (minTime < minTimeBound) {
     minTime = minTimeBound;
-    os_log_info(logger, "Basing minTime on value specified in preferences.");
+    os_log_info(logger, "Basing minTime on value specified in settings.");
   }
 
   os_log_info(logger, "minTime=%@, maxTime=%@",

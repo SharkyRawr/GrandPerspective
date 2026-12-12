@@ -1,5 +1,5 @@
 /* Color mapping scheme */
-"access" = "访问时间";
+"access" = "上次访问时间";
 
 /* Filter test */
 "Audio" = "音频";
@@ -26,10 +26,10 @@
 "creation" = "创建时间";
 
 /* Color palette */
-"Daytona" = "代托纳";
+"Daytona" = "代托纳海滩";
 
 /* File deletion preference option */
-"delete files and folders" = "删除文件和文件夹";
+"delete files and folders" = "文件和文件夹";
 
 /* File deletion preference option */
 "delete nothing" = "不删除";
@@ -47,7 +47,7 @@
 "files" = "文件";
 
 /* Color palette */
-"FlyingGeese" = "雁阵";
+"FlyingGeese" = "品红魔法";
 
 /* Color mapping scheme */
 "folder" = "文件夹";
@@ -155,10 +155,10 @@
 "rescan all" = "重新扫描全部内容";
 
 /* Rescan preference option */
-"rescan visible" = "重新扫描可见内容";
+"rescan visible" = "重新扫描视图中的文件夹";
 
 /* Preference option for what to do after last view is closed */
-"show welcome" = "显示欢迎页面";
+"show welcome" = "显示欢迎窗口";
 
 /* Color mapping scheme */
 "size" = "大小";
@@ -173,10 +173,10 @@
 "Tiny files" = "微型文件";
 
 /* Color mapping scheme */
-"top folder" = "上级文件夹";
+"top folder" = "顶层文件夹";
 
 /* Color mapping scheme */
-"uniform type" = "统一类型";
+"uniform type" = "文件类型";
 
 /* Preference option for display focus */
 "unlimited" = "无限制";
