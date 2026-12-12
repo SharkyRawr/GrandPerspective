@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -46,7 +46,7 @@
 #import "ScanProgressTracker.h"
 #import "UniformType.h"
 #import "UniformTypeInventory.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 NSString  *LogicalFileSizeName = @"logical";

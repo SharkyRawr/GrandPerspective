@@ -1,4 +1,4 @@
-/* Class = "NSWindow"; title = "Preferences"; ObjectID = "6"; */
+/* Class = "NSWindow"; title = "Settings"; ObjectID = "6"; */
 "6.title" = "Προτιμήσεις";
 
 /* Class = "NSBox"; title = "Display"; ObjectID = "29"; */
@@ -52,7 +52,7 @@
 /* Class = "NSTextFieldCell"; title = "After closing last view:"; ObjectID = "KFu-2k-t7Z"; */
 "KFu-2k-t7Z.title" = "Μετά το κλείσιμο της τελευταίας προβολής:";
 
-/* Class = "NSMenuItem"; title = "Terminate application"; ObjectID = "Rrr-CG-7lo"; */
+/* Class = "NSMenuItem"; title = "Quit application"; ObjectID = "Rrr-CG-7lo"; */
 "Rrr-CG-7lo.title" = "Τερματισμός εφαρμογής";
 
 /* Class = "NSTextFieldCell"; title = "Display focus:"; ObjectID = "tci-ro-rrH"; */

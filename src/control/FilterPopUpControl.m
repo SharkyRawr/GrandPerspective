@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -23,7 +23,7 @@
 #import "UniqueTagsTransformer.h"
 #import "NotifyingDictionary.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 NSString  *SelectedFilterRenamed = @"selectedFilterRenamed";

@@ -1,5 +1,5 @@
 /* Class = "NSWindow"; title = "Uniform type ranking"; ObjectID = "9"; */
-"9.title" = "类型统一排名";
+"9.title" = "统一类型排序";
 
 /* Class = "NSBox"; title = "Ordered file types"; ObjectID = "24"; */
 "24.title" = "文件类型顺序";
@@ -29,5 +29,5 @@
 "98.title" = "移至底部";
 
 /* Class = "NSTextFieldCell"; title = "Note: The order determines which file types have a unique color when coloring by \"File type\" is used. Colors are assigned from top to bottom to all types that are not hidden, until all colors in the active color palette have been used. "; ObjectID = "103"; */
-"103.title" = "注意： 类型的顺序决定了在根据“文件种类”上色时，哪种文件类型拥有唯一的颜色。颜色自上而下分配给所有未隐藏的类型，直到调色盘内所有可用颜色均被使用。";
+"103.title" = "注意：类型的顺序决定了在根据“文件类型”着色时，哪种文件类型拥有唯一的颜色。颜色自上而下分配给所有未隐藏的类型，直到调色盘内所有可用颜色均被使用。";
 

@@ -35,7 +35,7 @@
 "51.title" = "MB";
 
 /* Class = "NSMenuItem"; title = "bytes"; ObjectID = "53"; */
-"53.title" = "B";
+"53.title" = "字节";
 
 /* Class = "NSMenuItem"; title = "kB"; ObjectID = "56"; */
 "56.title" = "kB";

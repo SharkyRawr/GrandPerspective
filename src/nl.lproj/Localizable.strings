@@ -110,7 +110,7 @@
 "Do you want to delete the package \"%@\"?" = "Wilt u het pakket \"%@\" verwijderen?";
 
 /* FDA warning alert */
-"Edit System Preferences" = "Wijzig Systeem Voorkeuren";
+"Edit System Settings" = "Wijzig Systeem Instelingen";
 
 /* Parse error */
 "Encountered filter after folder" = "Een filter volgde na een folder";
@@ -455,7 +455,7 @@
 "These filters do not exist anymore. Their old definition is used instead" = "Deze filters bestaan niet meer. Hun oorspronkelijke definitie zal daarom gebruikt worden";
 
 /* FDA warning alert */
-"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences." = "Dit beperkt mogelijk de schijfinhoud die het kan zien. Dit kan verholpen worden door de rechten toe te kennen in de Systeem Voorkeuren.";
+"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings." = "Dit beperkt mogelijk de schijfinhoud die het kan zien. Dit kan verholpen worden door de rechten toe te kennen in de Systeem Instelingen.";
 
 /* Part of tool tip for uniform types */
 "Top-level type" = "Basistype";

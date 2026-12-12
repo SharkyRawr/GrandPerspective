@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -26,7 +26,7 @@
 @class FiltersWindowControl;
 @class UniformTypeRankingWindowControl;
 @class FilterSelectionPanelControl;
-@class PreferencesPanelControl;
+@class SettingsPanelControl;
 @class StartWindowControl;
 @class ExportAsTextDialogControl;
 
@@ -40,7 +40,7 @@
   VisibleAsynchronousTaskManager  *xmlReadTaskManager;
 
   StartWindowControl  *startWindowControl;
-  PreferencesPanelControl  *preferencesPanelControl;
+  SettingsPanelControl  *settingsPanelControl;
   FilterSelectionPanelControl  *filterSelectionPanelControl;
   FiltersWindowControl  *filtersWindowControl;
   UniformTypeRankingWindowControl  *uniformTypeWindowControl;

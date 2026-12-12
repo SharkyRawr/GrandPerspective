@@ -110,7 +110,7 @@
 "Do you want to delete the package \"%@\"?" = "Haluatko poistaa paketin \"%@\"?";
 
 /* FDA warning alert */
-"Edit System Preferences" = "Muokkaa Järjestelmäasetuksia";
+"Edit System Settings" = "Muokkaa Järjestelmäasetuksia";
 
 /* Parse error */
 "Encountered filter after folder" = "Suodatin kohdattiin hakemiston jälkeen";
@@ -455,7 +455,7 @@
 "These filters do not exist anymore. Their old definition is used instead" = "Näitä suotimia ei ole enää olemassa. Sen sijaan käytössä on niiden vanha määritelmä";
 
 /* FDA warning alert */
-"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences." = "Tämä saattaa rajoittaa, mitä levyn sisältöä se voi nähdä. Ongelman voi korjata myöntämällä oikeuden Järjestelmäasetuksissa";
+"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings." = "Tämä saattaa rajoittaa, mitä levyn sisältöä se voi nähdä. Ongelman voi korjata myöntämällä oikeuden Järjestelmäasetuksissa";
 
 /* Part of tool tip for uniform types */
 "Top-level type" = "Ylätason tyyppi";

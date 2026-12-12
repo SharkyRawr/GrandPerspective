@@ -110,7 +110,7 @@
 "Do you want to delete the package \"%@\"?" = "“%@” paketini silmek istiyor musunuz?";
 
 /* FDA warning alert */
-"Edit System Preferences" = "Sistem Ayarları'nı Aç";
+"Edit System Settings" = "Sistem Ayarları'nı Aç";
 
 /* Parse error */
 "Encountered filter after folder" = "Klasörden sonra süzgeç bulundu";
@@ -455,7 +455,7 @@
 "These filters do not exist anymore. Their old definition is used instead" = "Süzgeçler artık yok. Bunun yerine eski tanımlar kullanılacak";
 
 /* FDA warning alert */
-"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences." = "Bu, onun görebileceği disk alanını sınırlayabilir. Bu sorunu çözmek için Sistem Ayarları'ndan gerekli izinleri sağlayabilirsiniz";
+"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings." = "Bu, onun görebileceği disk alanını sınırlayabilir. Bu sorunu çözmek için Sistem Ayarları'ndan gerekli izinleri sağlayabilirsiniz";
 
 /* Part of tool tip for uniform types */
 "Top-level type" = "Üst düzey tür";

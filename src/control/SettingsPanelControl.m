@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -17,7 +17,7 @@
  * 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA. 
  */
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 #import "DirectoryViewControl.h"
 #import "MainMenuControl.h"
@@ -55,8 +55,8 @@ NSString  *DefaultFilterKey_Deprecated = @"defaultFilter";
 // Can be set from the FDA warning sheets and panels
 NSString  *SuppressFdaWarningsKey = @"suppressFdaWarnings";
 
-/* Note: The preferences below cannot currently be changed from the preferences panel; they are set
- * by the application defaults and can be changed by manually editing the user preferences file.
+/* Note: The settings below cannot currently be changed from the settings panel; they are set
+ * by the application defaults and can be changed by manually editing the user settings file.
  */
 NSString  *DefaultRescanActionKey = @"defaultRescanAction";
 NSString  *ConfirmFolderDeletionKey = @"confirmFolderDeletion";
@@ -78,7 +78,7 @@ NSString  *SuppressFdaSuccessKey = @"suppressFdaSuccess";
 
 NSString  *UnlimitedDisplayFocusValue = @"unlimited";
 
-@interface PreferencesPanelControl (PrivateMethods)
+@interface SettingsPanelControl (PrivateMethods)
 
 + (BOOL) doesAppHaveFileDeletePermission;
 
@@ -93,14 +93,14 @@ NSString  *UnlimitedDisplayFocusValue = @"unlimited";
 
 @end
 
-@implementation PreferencesPanelControl
+@implementation SettingsPanelControl
 
 static BOOL appHasDeletePermission;
 
 // Thread-safe initialisation
 + (void)initialize {
   // TODO: Re-enable once this works again.
-  appHasDeletePermission = YES; // [PreferencesPanelControl doesAppHaveFileDeletePermission];
+  appHasDeletePermission = YES; // [SettingsPanelControl doesAppHaveFileDeletePermission];
 }
 
 + (BOOL) appHasDeletePermission {
@@ -125,7 +125,7 @@ static BOOL appHasDeletePermission;
 
 
 - (NSString *)windowNibName {
-  return @"PreferencesPanel";
+  return @"SettingsPanel";
 }
 
 - (void) windowDidLoad {
@@ -248,10 +248,10 @@ static BOOL appHasDeletePermission;
   }
 }
 
-@end // @implementation PreferencesPanelControl
+@end // @implementation SettingsPanelControl
 
 
-@implementation PreferencesPanelControl (PrivateMethods)
+@implementation SettingsPanelControl (PrivateMethods)
 
 - (void) setupPopUp:(NSPopUpButton *)popUp
                 key:(NSString *)key
@@ -259,7 +259,7 @@ static BOOL appHasDeletePermission;
   UniqueTagsTransformer  *tagMaker = UniqueTagsTransformer.defaultUniqueTagsTransformer;
   NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
   
-  // Associate the pop-up with its key in the preferences by their tag.
+  // Associate the pop-up with its key in the settings by their tag.
   popUp.tag = [[tagMaker transformedValue: key] intValue];
 
   // Initialise the pop-up with its (localized) content
@@ -369,4 +369,4 @@ static BOOL appHasDeletePermission;
   return canDelete;
 }
 
-@end // @implementation PreferencesPanelControl (PrivateMethods)
+@end // @implementation SettingsPanelControl (PrivateMethods)

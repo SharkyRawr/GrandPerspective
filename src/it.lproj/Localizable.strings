@@ -110,7 +110,7 @@
 "Do you want to delete the package \"%@\"?" = "Vuoi cancellare il pacchetto \"%@\"?";
 
 /* FDA warning alert */
-"Edit System Preferences" = "Modifica Impostazioni di Sistema";
+"Edit System Settings" = "Modifica Impostazioni di Sistema";
 
 /* Parse error */
 "Encountered filter after folder" = "Filtro incontrato dopo la cartella";
@@ -455,7 +455,7 @@
 "These filters do not exist anymore. Their old definition is used instead" = "Questi filtri non esistono più. Al loro posto sarà utilizzata la loro vecchia definizione";
 
 /* FDA warning alert */
-"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences." = "Questo può limitare il contenuto del disco che è visualizzato. Per risolvere consenti accesso via Impostazioni di Sistema.";
+"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings." = "Questo può limitare il contenuto del disco che è visualizzato. Per risolvere consenti accesso via Impostazioni di Sistema.";
 
 /* Part of tool tip for uniform types */
 "Top-level type" = "Tipo di livello superiore";

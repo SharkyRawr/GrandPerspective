@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -96,7 +96,7 @@
 
   if ([name isEqualToString: NoneFilter]) {
     // User selected "no filter". This can be useful if the user has configured a scan filter in the
-    // preferences and wants to scan without this filter without changing the preferences.
+    // settings and wants to scan without this filter without changing the settings.
     return nil;
   }
 

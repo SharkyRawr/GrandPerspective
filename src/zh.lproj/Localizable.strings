@@ -5,7 +5,7 @@
 "%@ and %@" = "%1$@与%2$@";
 
 /* Enumeration of two items */
-"%@ or %@" = "%1$@与%2$@";
+"%@ or %@" = "%1$@或%2$@";
 
 /* Enumeration of three or more items with 1: an item, 2: two or more items */
 "%@, %@" = "%1$@、%2$@";
@@ -104,13 +104,13 @@
 "Do you want to delete the file \"%@\"?" = "您要删除文件“%@”吗？";
 
 /* Alert message */
-"Do you want to delete the folder \"%@\"?" = "您要删除文件夹“%@”吗?";
+"Do you want to delete the folder \"%@\"?" = "您要删除文件夹“%@”吗？";
 
 /* Alert message */
-"Do you want to delete the package \"%@\"?" = "你要删除包“%@”吗?";
+"Do you want to delete the package \"%@\"?" = "您要删除包“%@”吗？";
 
 /* FDA warning alert */
-"Edit System Preferences" = "编辑系统偏好设置";
+"Edit System Settings" = "编辑系统设置";
 
 /* Parse error */
 "Encountered filter after folder" = "在文件夹后遇到过滤条件";
@@ -158,7 +158,7 @@
 "Export scan data as text" = "导出扫描数据为文本";
 
 /* Alert message */
-"Failed to bind one or more filter tests:\n%@" = "绑定至少一个过滤条件测试失败：%@";
+"Failed to bind one or more filter tests:\n%@" = "绑定至少一个过滤条件测试失败：\n%@";
 
 /* Error message */
 "Failed to close file" = "关闭文件失败";
@@ -200,7 +200,7 @@
 "Failed to reveal the folder \"%@\"" = "显示文件夹“%@”失败";
 
 /* Alert message */
-"Failed to reveal the package \"%@\"" = "显示组件“%@”失败";
+"Failed to reveal the package \"%@\"" = "显示包“%@”失败";
 
 /* Alert message */
 "Failed to save the image" = "保存图像失败";
@@ -209,7 +209,7 @@
 "Failed to save the scan data to \"%@\"" = "将扫描数据保存到“%@”失败";
 
 /* Alert message */
-"Failed to update one or more filters:\n%@" = "更新至少一个过滤条件失败：%@";
+"Failed to update one or more filters:\n%@" = "更新至少一个过滤条件失败：\n%@";
 
 /* Error message */
 "Failed to write to file" = "写入文件失败";
@@ -236,7 +236,7 @@
 "Folder in view:" = "视图中的文件夹：";
 
 /* Alert message */
-"For %d files the reported (logical) size is larger than their actual (physical) size. Consider rescanning using the Physical file size measure" = "“%d”文件的报告（逻辑）大小超过其实际（物理）大小，请考虑使用物理大小测量方式重新扫描";
+"For %d files the reported (logical) size is larger than their actual (physical) size. Consider rescanning using the Physical file size measure" = "%d个文件的报告（逻辑）大小超过其实际（物理）大小，请考虑使用物理大小测量方式重新扫描";
 
 /* FDA success alert */
 "Full Disk Access is verified." = "已验证完整磁盘访问权限。";
@@ -302,7 +302,7 @@
 "OK" = "好";
 
 /* Misc. description for File type mapping scheme. */
-"other file types" = "其它文件类型";
+"other file types" = "其他文件类型";
 
 /* Legend for Level mapping scheme. */
 "Outermost level" = "最外层级";
@@ -353,10 +353,10 @@
 "Scan folder" = "扫描文件夹";
 
 /* Solitairy entry in Start window */
-"Scan Folder" = "选择文件夹";
+"Scan Folder" = "扫描文件夹";
 
 /* Entry in Start window, alongside other options */
-"Scan Other Folder" = "选择其它文件夹";
+"Scan Other Folder" = "扫描其他文件夹";
 
 /* Message in progress panel while scanning */
 "Scanning %@" = "正在扫描%@";
@@ -455,7 +455,7 @@
 "These filters do not exist anymore. Their old definition is used instead" = "这些过滤条件已不存在，将使用其旧定义";
 
 /* FDA warning alert */
-"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences." = "这可能限制其可见的磁盘内容。要解决这一问题，您可以通过系统偏好设置授予权限。";
+"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings." = "这可能限制其可见的磁盘内容。要解决这一问题，您可以通过系统设置授予权限。";
 
 /* Part of tool tip for uniform types */
 "Top-level type" = "顶层类型";

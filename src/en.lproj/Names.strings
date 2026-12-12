@@ -183,7 +183,7 @@
 
 
 /* Preference option for what to do after last view is closed */
-"quit" = "Terminate application";
+"quit" = "Quit application";
 
 /* Preference option for what to do after last view is closed */
 "show welcome" = "Show welcome window";

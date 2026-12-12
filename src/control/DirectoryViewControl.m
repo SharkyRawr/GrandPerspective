@@ -1,4 +1,4 @@
-/* GrandPerspective, Version 3.8.1 
+/* GrandPerspective, Version 3.8.2 
  *   A utility for macOS that graphically shows disk usage. 
  * Copyright (C) 2005-2025, Erwin Bonsma 
  * 
@@ -32,7 +32,7 @@
 #import "DirectoryViewControlSettings.h"
 #import "DirectoryViewDisplaySettings.h"
 #import "ControlPanelControl.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "MainMenuControl.h"
 
 #import "TreeDrawerSettings.h"
@@ -685,7 +685,7 @@ NSString  *ViewWillCloseEvent = @"viewWillClose";
           // Can only delete actual files.
           && selectedFile.isPhysical
 
-          // Can this type of item be deleted (according to the preferences)?
+          // Can this type of item be deleted (according to the settings)?
           && ((canDeleteFiles && !selectedFile.isDirectory)
               || (canDeleteFolders && selectedFile.isDirectory))
 
@@ -925,11 +925,11 @@ NSString  *ViewWillCloseEvent = @"viewWillClose";
       [fileDeletionTargets isEqualToString: OnlyDeleteFiles] ||
       [fileDeletionTargets isEqualToString: DeleteFilesAndFolders]
     ) &&
-    [PreferencesPanelControl appHasDeletePermission]
+    [SettingsPanelControl appHasDeletePermission]
   );
   canDeleteFolders = (
     [fileDeletionTargets isEqualToString: DeleteFilesAndFolders] &&
-    [PreferencesPanelControl appHasDeletePermission]
+    [SettingsPanelControl appHasDeletePermission]
   );
   confirmFileDeletion = [[userDefaults objectForKey: ConfirmFileDeletionKey] boolValue];
   confirmFolderDeletion = [[userDefaults objectForKey: ConfirmFolderDeletionKey] boolValue];
